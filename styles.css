@@ -382,18 +382,10 @@ h1 {
 }
 
 /* About */
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 20px;
-  align-items: stretch;
-}
-
 .about-card {
-  padding: 26px;
+  padding: 28px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   gap: 14px;
 }
 
@@ -404,48 +396,6 @@ h1 {
 
 .about-card strong {
   color: var(--heading);
-}
-
-.terminal-card {
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-
-.terminal-bar {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  padding: 12px 16px;
-  border-bottom: 1px solid var(--border);
-  background: rgba(148, 163, 184, 0.05);
-}
-
-.dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-}
-
-.dot.red { background: #f87171; }
-.dot.yellow { background: #fbbf24; }
-.dot.green { background: #34d399; }
-
-.terminal-title {
-  margin-left: 8px;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--text-muted);
-}
-
-.terminal-code {
-  margin: 0;
-  padding: 18px;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  line-height: 1.6;
-  color: var(--text);
-  overflow-x: auto;
 }
 
 /* Timeline */
@@ -623,14 +573,8 @@ h1 {
   padding: 6px 12px;
   border-radius: 10px;
   border: 1px solid var(--border);
-  color: var(--text-muted);
-  background: rgba(148, 163, 184, 0.05);
-}
-
-.skill-pill.core {
   color: var(--heading);
-  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
-  background: var(--accent-soft);
+  background: rgba(148, 163, 184, 0.08);
   font-weight: 500;
 }
 
@@ -780,7 +724,6 @@ h1 {
   .hero-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .about-grid,
   .skills-grid,
   .notes-grid {
     grid-template-columns: 1fr;
