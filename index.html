@@ -95,9 +95,9 @@
         </p>
 
         <p class="hero-summary">
-          I design and ship production multi-agent AI platforms, LLM workflows,
+          I design and ship production multi-agent AI applications, LLM workflows,
           and scalable backend services—owning systems end-to-end from prototype
-          to autoscaling Cloud Run production serving 500+ users daily.
+          to Google Cloud Run production serving 500+ daily users.
         </p>
 
         <div class="hero-cta">
@@ -153,19 +153,18 @@
           I'm an <strong>AI Engineer</strong> with 3 years of experience across
           <strong>Agentic AI</strong>, <strong>LLM Systems</strong>,
           <strong>Backend Engineering</strong>, and <strong>Production ML</strong>.
-          At Keywords Studios, I own end-to-end a multi-agent AI platform serving
-          500+ users daily across three autoscaling Google Cloud Run services—consolidating
-          data from disconnected systems into PostgreSQL, flagging discrepancies
-          automatically, and generating analytical reports with human-in-the-loop
-          workflows.
+          Currently at Keywords Studios, I build and own a production agentic AI
+          application for workflow automation serving 500+ users daily on Google
+          Cloud Run and Cloud SQL.
         </p>
         <p>
-          My work focuses on what makes LLM and agentic systems reliable in
-          production: flattening deep sub-agent hierarchies, routing low-complexity
-          decisions to smaller System 1 models, enforcing deterministic guardrails
-          and RBAC via callbacks, building idempotent REST integrations with OAuth
-          concurrency safety, and designing autonomous multi-agent ML experimentation
-          loops.
+          My engineering focus is making agentic AI and ML systems fast,
+          predictable, and reliable in production—designing multi-agent
+          orchestration with <strong>Google ADK</strong>, <strong>LangGraph</strong>,
+          and <strong>LangChain</strong>, optimizing LLM latency and tool
+          execution, fine-tuning models in <strong>PyTorch</strong>, and
+          building scalable <strong>FastAPI</strong> and <strong>PostgreSQL</strong>
+          services on <strong>GCP</strong>.
         </p>
       </div>
     </section>
@@ -189,46 +188,35 @@
           </div>
           <ul class="bullet-list">
             <li>
-              <strong>Architecture &amp; scale:</strong> Own end-to-end (prototype to
-              production) a multi-agent AI platform using Google ADK, Gemini, and
-              tool calling serving 500+ users daily. Migrated a single-VM prototype
-              into three autoscaling Cloud Run services (frontend, backend, telemetry)
-              backed by Cloud SQL (PostgreSQL), Snowflake, Cloud Tasks, Cloud Scheduler,
-              and Cloud Armor perimeter security with rate/quota controls.
+              <strong>End-to-end ownership:</strong> Own from prototype to
+              production an agentic AI application for internal workflow
+              automation serving 500+ users daily.
             </li>
             <li>
-              <strong>Pipelines, reconciliation &amp; HITL reporting:</strong> Built
-              scheduled multi-source ingestion and cross-system reconciliation pipelines
-              into normalized Cloud SQL tables alongside 4 recurring analytical report
-              workflows—generating drafts only once numbers reconcile, with human-in-the-loop
-              approvals and structured multiple-choice disambiguation.
+              <strong>Agentic orchestration &amp; backend services:</strong>
+              Architect multi-agent workflows, tool calling, and human-in-the-loop
+              approvals using Google ADK, Gemini, Python, and FastAPI.
             </li>
             <li>
-              <strong>Latency &amp; token optimization:</strong> Flattened deep
-              sub-agent hierarchies, passed large payloads through shared ADK state
-              instead of LLM-serialized JSON arguments, replaced general LLM routing
-              with smaller System 1 scoring/classification models, served cached
-              templates without LLM calls when customization isn't needed, and kept
-              deterministic math in Python.
+              <strong>Latency, cost &amp; reliability optimization:</strong>
+              Streamlined agent hierarchies, state-based tool execution, and
+              deterministic backend validation to improve response latency, token
+              efficiency, and output accuracy.
             </li>
             <li>
-              <strong>Guardrails, memory &amp; distributed OAuth:</strong> Moved
-              domain rules into deterministic <code>before_model</code> callbacks,
-              implemented user-, session-, and application-level ADK memory caching
-              with strict tenant/feature RBAC, fixed concurrent Google Workspace
-              (Drive/Gmail) OAuth refresh race conditions via PostgreSQL user-level
-              locking, and built idempotent REST API integrations with audit trails.
+              <strong>Cloud deployment &amp; data pipelines:</strong> Deployed and
+              maintain scalable services on Google Cloud Run backed by Cloud SQL
+              (PostgreSQL), scheduled background workflows, and resilient REST
+              API integrations.
             </li>
           </ul>
           <div class="tag-row">
             <span class="tag">Google ADK</span>
             <span class="tag">Gemini</span>
             <span class="tag">FastAPI</span>
-            <span class="tag">Cloud Run</span>
+            <span class="tag">Google Cloud Run</span>
             <span class="tag">Cloud SQL (PostgreSQL)</span>
-            <span class="tag">Snowflake</span>
-            <span class="tag">Cloud Tasks</span>
-            <span class="tag">RBAC</span>
+            <span class="tag">Docker</span>
           </div>
         </article>
 
@@ -354,9 +342,8 @@
             <span class="skill-pill">Google ADK</span>
             <span class="skill-pill">LangGraph</span>
             <span class="skill-pill">LangChain</span>
-            <span class="skill-pill">Multi-Agent Topology Design</span>
-            <span class="skill-pill">System 1 Decision Models</span>
-            <span class="skill-pill">ADK Tiered Memory &amp; Callbacks</span>
+            <span class="skill-pill">Multi-Agent Systems</span>
+            <span class="skill-pill">Guardrails &amp; Memory Design</span>
             <span class="skill-pill">MCP</span>
             <span class="skill-pill">Tool Calling</span>
             <span class="skill-pill">RAG &amp; Vector Search (ChromaDB)</span>
@@ -388,13 +375,11 @@
           <div class="pill-wrap">
             <span class="skill-pill">Python</span>
             <span class="skill-pill">FastAPI</span>
-            <span class="skill-pill">SQL (PostgreSQL, SQLAlchemy, Snowflake)</span>
+            <span class="skill-pill">SQL (PostgreSQL, SQLAlchemy)</span>
             <span class="skill-pill">Data Modeling &amp; ETL</span>
-            <span class="skill-pill">Reconciliation &amp; Validation Pipelines</span>
-            <span class="skill-pill">OAuth Token &amp; Concurrency Control</span>
+            <span class="skill-pill">Asyncio &amp; Pydantic</span>
             <span class="skill-pill">REST APIs &amp; Webhooks</span>
             <span class="skill-pill">Pagination, Rate Limiting &amp; Idempotency</span>
-            <span class="skill-pill">Google Workspace (Drive, Gmail)</span>
           </div>
         </div>
 
@@ -405,13 +390,11 @@
           </div>
           <div class="pill-wrap">
             <span class="skill-pill">Docker</span>
-            <span class="skill-pill">GCP (Cloud Run, Cloud Tasks, Cloud Scheduler)</span>
-            <span class="skill-pill">Cloud SQL Postgres</span>
-            <span class="skill-pill">Cloud Armor</span>
+            <span class="skill-pill">GCP (Cloud Run, Cloud SQL)</span>
+            <span class="skill-pill">Cloud Deployment &amp; Maintenance</span>
             <span class="skill-pill">Git &amp; CI/CD</span>
             <span class="skill-pill">pytest</span>
-            <span class="skill-pill">Audit Logging &amp; Telemetry</span>
-            <span class="skill-pill">RBAC</span>
+            <span class="skill-pill">Logging &amp; Telemetry</span>
             <span class="skill-pill">Linux</span>
           </div>
         </div>
