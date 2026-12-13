@@ -64,7 +64,7 @@
 
   // Copy email to clipboard
   copyEmailBtn?.addEventListener("click", async () => {
-    const email = copyEmailBtn.dataset.email || "bharathsaireddy.a@gmail.com";
+    const email = copyEmailBtn.dataset.email || "bharathsaireddy7161@gmail.com";
     const originalText = copyEmailBtn.textContent;
     try {
       await navigator.clipboard.writeText(email);
